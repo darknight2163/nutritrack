@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.routes import calories
+from app.routes import bmi, calories
 
 load_dotenv()
 
@@ -23,6 +23,7 @@ app.add_middleware(
 )
 
 app.include_router(calories.router)
+app.include_router(bmi.router)
 
 
 @app.get("/api/health", tags=["meta"])

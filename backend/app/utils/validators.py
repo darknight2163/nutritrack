@@ -1,6 +1,6 @@
 """Request/response schemas and validation limits for the calorie service."""
 from enum import Enum
-from typing import List
+from typing import List, Optional
 
 from pydantic import BaseModel, Field
 
@@ -40,4 +40,34 @@ class CalorieResponse(BaseModel):
     activity_multiplier: float
     formula: str
     targets: List[GoalTarget]
+    notes: List[str]
+
+
+# ---------------------------------------------------------------------------
+# BMI schemas
+# ---------------------------------------------------------------------------
+class BMIRequest(BaseModel):
+    height_cm: float = Field(..., ge=100, le=250, allow_inf_nan=False)
+    weight_kg: float = Field(..., ge=25, le=300, allow_inf_nan=False)
+
+
+class BMICategoryBand(BaseModel):
+    category: str
+    label: str
+    min: float
+    max: Optional[float] = None   # None = open ended (top band)
+
+
+class HealthyWeightRange(BaseModel):
+    min_kg: float
+    max_kg: float
+
+
+class BMIResponse(BaseModel):
+    bmi: float
+    category: str
+    label: str
+    healthy_weight_range: HealthyWeightRange
+    formula: str
+    scale: List[BMICategoryBand]
     notes: List[str]

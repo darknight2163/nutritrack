@@ -39,3 +39,10 @@ export const calculateCalories = (payload) =>
   });
 
 export const getHealth = () => request("/api/health");
+
+export const calculateBmi = (payload) =>
+  request("/api/bmi", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
