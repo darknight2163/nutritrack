@@ -1,0 +1,244 @@
+{
+  "hero": {
+    "width": 1000,
+    "height": 558,
+    "variants": [
+      {
+        "w": 480,
+        "file": "hero-480.webp",
+        "kb": 27
+      },
+      {
+        "w": 800,
+        "file": "hero-800.webp",
+        "kb": 58
+      },
+      {
+        "w": 1000,
+        "file": "hero-1000.webp",
+        "kb": 82
+      }
+    ]
+  },
+  "bmi": {
+    "width": 1280,
+    "height": 855,
+    "variants": [
+      {
+        "w": 480,
+        "file": "bmi-480.webp",
+        "kb": 15
+      },
+      {
+        "w": 800,
+        "file": "bmi-800.webp",
+        "kb": 29
+      },
+      {
+        "w": 1280,
+        "file": "bmi-1280.webp",
+        "kb": 52
+      }
+    ]
+  },
+  "calories": {
+    "width": 1280,
+    "height": 853,
+    "variants": [
+      {
+        "w": 480,
+        "file": "calories-480.webp",
+        "kb": 17
+      },
+      {
+        "w": 800,
+        "file": "calories-800.webp",
+        "kb": 39
+      },
+      {
+        "w": 1280,
+        "file": "calories-1280.webp",
+        "kb": 87
+      }
+    ]
+  },
+  "foods": {
+    "width": 1264,
+    "height": 848,
+    "variants": [
+      {
+        "w": 480,
+        "file": "foods-480.webp",
+        "kb": 24
+      },
+      {
+        "w": 800,
+        "file": "foods-800.webp",
+        "kb": 52
+      },
+      {
+        "w": 1264,
+        "file": "foods-1264.webp",
+        "kb": 109
+      }
+    ]
+  },
+  "plank": {
+    "width": 870,
+    "height": 580,
+    "variants": [
+      {
+        "w": 480,
+        "file": "plank-480.webp",
+        "kb": 17
+      },
+      {
+        "w": 800,
+        "file": "plank-800.webp",
+        "kb": 36
+      },
+      {
+        "w": 870,
+        "file": "plank-870.webp",
+        "kb": 40
+      }
+    ]
+  },
+  "weight": {
+    "width": 674,
+    "height": 581,
+    "variants": [
+      {
+        "w": 480,
+        "file": "weight-480.webp",
+        "kb": 20
+      },
+      {
+        "w": 674,
+        "file": "weight-674.webp",
+        "kb": 34
+      }
+    ]
+  },
+  "running": {
+    "width": 870,
+    "height": 580,
+    "variants": [
+      {
+        "w": 480,
+        "file": "running-480.webp",
+        "kb": 16
+      },
+      {
+        "w": 800,
+        "file": "running-800.webp",
+        "kb": 37
+      },
+      {
+        "w": 870,
+        "file": "running-870.webp",
+        "kb": 44
+      }
+    ]
+  },
+  "bowl": {
+    "width": 626,
+    "height": 522,
+    "variants": [
+      {
+        "w": 480,
+        "file": "bowl-480.webp",
+        "kb": 18
+      },
+      {
+        "w": 626,
+        "file": "bowl-626.webp",
+        "kb": 27
+      }
+    ]
+  },
+  "weightLost": {
+    "width": 870,
+    "height": 580,
+    "variants": [
+      {
+        "w": 480,
+        "file": "weightLost-480.webp",
+        "kb": 5
+      },
+      {
+        "w": 800,
+        "file": "weightLost-800.webp",
+        "kb": 10
+      },
+      {
+        "w": 870,
+        "file": "weightLost-870.webp",
+        "kb": 12
+      }
+    ]
+  },
+  "cycling": {
+    "width": 870,
+    "height": 581,
+    "variants": [
+      {
+        "w": 480,
+        "file": "cycling-480.webp",
+        "kb": 26
+      },
+      {
+        "w": 800,
+        "file": "cycling-800.webp",
+        "kb": 66
+      },
+      {
+        "w": 870,
+        "file": "cycling-870.webp",
+        "kb": 82
+      }
+    ]
+  },
+  "water": {
+    "width": 870,
+    "height": 580,
+    "variants": [
+      {
+        "w": 480,
+        "file": "water-480.webp",
+        "kb": 5
+      },
+      {
+        "w": 800,
+        "file": "water-800.webp",
+        "kb": 10
+      },
+      {
+        "w": 870,
+        "file": "water-870.webp",
+        "kb": 12
+      }
+    ]
+  },
+  "together": {
+    "width": 1032,
+    "height": 581,
+    "variants": [
+      {
+        "w": 480,
+        "file": "together-480.webp",
+        "kb": 16
+      },
+      {
+        "w": 800,
+        "file": "together-800.webp",
+        "kb": 33
+      },
+      {
+        "w": 1032,
+        "file": "together-1032.webp",
+        "kb": 48
+      }
+    ]
+  }
+}
