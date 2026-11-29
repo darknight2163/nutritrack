@@ -2,8 +2,8 @@
 
 Nutrition and fitness utilities. No AI-generated nutrition values — only formulas and curated data.
 
-Currently implemented: **Daily Calorie Calculator** (backend + React UI).
-BMI and Food Explorer are placeholders in the UI.
+Currently implemented: **Daily Calorie Calculator** and **BMI Calculator** (backend + React UI).
+Food Explorer is a placeholder in the UI.
 
 ## Run the backend
 ```bash
@@ -18,6 +18,11 @@ API docs: http://127.0.0.1:8000/docs
 `POST /api/calories`
 ```json
 { "age": 30, "gender": "male", "height_cm": 175, "weight_kg": 70, "activity_level": "moderate" }
+```
+
+`POST /api/bmi`
+```json
+{ "height_cm": 175, "weight_kg": 70 }
 ```
 
 ## Run the frontend

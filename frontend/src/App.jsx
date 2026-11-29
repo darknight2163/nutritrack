@@ -5,6 +5,7 @@ import ComingSoon from "./components/ComingSoon.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
 import { IMAGES } from "./images.js";
 import CalorieCalculator from "./pages/CalorieCalculator.jsx";
+import BmiCalculator from "./pages/BmiCalculator.jsx";
 
 const NAV = [
   { path: "/", label: "Home", icon: HomeIcon },
@@ -31,10 +32,7 @@ export default function App() {
 
   let page;
   if (path === "/calories") page = <CalorieCalculator />;
-  else if (path === "/bmi")
-    page = <ComingSoon title="BMI Calculator" icon={GaugeIcon} image={IMAGES.bmi} accent={{ image: IMAGES.weight, label: "Know your numbers" }}
-      summary="Enter your height and weight to see your body mass index and category."
-      features={["Height and weight input", "Category classification", "Instant result"]} />;
+  else if (path === "/bmi") page = <BmiCalculator />;
   else if (path === "/foods")
     page = <ComingSoon title="Food Explorer" icon={FoodSearchIcon} image={IMAGES.foods} accent={{ image: IMAGES.bowl, label: "Eat the rainbow" }}
       summary="Search Indian and popular international foods in a curated, verified dataset."

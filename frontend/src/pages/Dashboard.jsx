@@ -6,7 +6,7 @@ import { IMAGES } from "../images.js";
 const tools = [
   { to: "#/calories", title: "Daily Calories", icon: FlameIcon, live: true, image: IMAGES.calories,
     text: "Work out how much energy you burn in a day from your age, size and activity." },
-  { to: "#/bmi", title: "BMI Calculator", icon: GaugeIcon, live: false, image: IMAGES.bmi,
+  { to: "#/bmi", title: "BMI Calculator", icon: GaugeIcon, live: true, image: IMAGES.bmi,
     text: "Check your body mass index and see which category it falls into." },
   { to: "#/foods", title: "Food Explorer", icon: FoodSearchIcon, live: false, image: IMAGES.foods,
     text: "Look up calories, protein, carbs and fats for Indian and global foods." },
